@@ -43,13 +43,27 @@ python3 --version
 
 ## 📦 Install Dependencies
 
-Install the required Python packages:
+Install the required Python packages on venv:
 
 ```bash
-pip install pandas matplotlib flake8
+python3.10 -m venv .venv
+
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
+python -m pip install pandas matplotlib flake8
+
+python --version
+python -m pip list
 ```
 
 ## 🧪 Running and Checking the Exercises
+
+Check the code style with flake8:
+
+```bash
+flake8 .
+```
 
 The following CSV datasets are used as test data for the exercises:
 
@@ -62,21 +76,19 @@ Make sure the required CSV files are available in the corresponding exercise dir
 Run the exercises from the project root:
 
 ```bash
-python3 ex00/load_csv.py life_expectancy_years.csv
+python3 ex00/load_csv.py ex00/life_expectancy_years.csv
 python3 ex01/aff_life.py
 python3 ex02/aff_pop.py
 python3 ex03/projection_life.py
 ```
 
-Check the code style with flake8:
-
-```bash
-flake8 .
-```
-
 ## 📊 Exercises
 
 ### ex00 — Load CSV
+
+```bash
+python3 ex00/load_csv.py ex00/life_expectancy_years.csv
+```
 
 Loads a CSV dataset using pandas and displays its dimensions.
 
@@ -88,6 +100,11 @@ Loading dataset of dimensions (195, 302)
 
 ### ex01 — Life Expectancy
 
+
+```bash
+python3 ex01/aff_life.py
+```
+
 Loads the life expectancy dataset and displays the life expectancy of the campus country over time.
 
 The exercise uses:
@@ -96,6 +113,10 @@ The exercise uses:
 - Germany
 
 ### ex02 — Population
+
+```bash
+python3 ex02/aff_pop.py
+```
 
 Loads the population dataset and compares the population of the campus country with another country.
 
@@ -107,6 +128,10 @@ The exercise uses:
 - Years 1800–2050
 
 ### ex03 — Life Expectancy Projection
+
+```bash
+python3 ex03/projection_life.py
+```
 
 Loads income and life expectancy datasets and displays the relationship between gross national product per person and life expectancy for the year 1900.
 
