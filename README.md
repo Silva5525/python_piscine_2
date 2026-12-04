@@ -1,6 +1,6 @@
 # python_piscine_2
 
-Training Piscine Python for datascience - 2
+Training Piscine Python for Data Science - 2
 
 ## 📌 About
 
@@ -30,10 +30,10 @@ Each `exXX/` folder contains the files required for its exercise.
 
 ## ⚙️ Requirements
 
-* Python **3.10+**
-* `pandas`
-* `matplotlib`
-* `flake8`
+- Python **3.10**
+- `pandas`
+- `matplotlib`
+- `flake8`
 
 Check your Python version:
 
@@ -49,18 +49,26 @@ Install the required Python packages:
 pip install pandas matplotlib flake8
 ```
 
-## 🧪 Test and Style Check
+## 🧪 Running and Checking the Exercises
 
-Run an exercise from the project root:
+The following CSV datasets are used as test data for the exercises:
+
+- `life_expectancy_years.csv`
+- `population_total.csv`
+- `income_per_person_gdppercapita_ppp_inflation_adjusted.csv`
+
+Make sure the required CSV files are available in the corresponding exercise directories before running the programs.
+
+Run the exercises from the project root:
 
 ```bash
-python3 ex00/load_csv.py
+python3 ex00/load_csv.py life_expectancy_years.csv
 python3 ex01/aff_life.py
 python3 ex02/aff_pop.py
 python3 ex03/projection_life.py
 ```
 
-Check the code style:
+Check the code style with flake8:
 
 ```bash
 flake8 .
@@ -72,7 +80,7 @@ flake8 .
 
 Loads a CSV dataset using pandas and displays its dimensions.
 
-Example:
+Example output:
 
 ```text
 Loading dataset of dimensions (195, 302)
@@ -82,30 +90,42 @@ Loading dataset of dimensions (195, 302)
 
 Loads the life expectancy dataset and displays the life expectancy of the campus country over time.
 
+The exercise uses:
+
+- `life_expectancy_years.csv`
+- Germany
+
 ### ex02 — Population
 
 Loads the population dataset and compares the population of the campus country with another country.
 
 The exercise uses:
 
+- `population_total.csv`
 - Germany
 - Belgium
-
-and displays the population from 1800 to 2050.
+- Years 1800–2050
 
 ### ex03 — Life Expectancy Projection
 
 Loads income and life expectancy datasets and displays the relationship between gross national product per person and life expectancy for the year 1900.
 
+The exercise uses:
+
+- `income_per_person_gdppercapita_ppp_inflation_adjusted.csv`
+- `life_expectancy_years.csv`
+
 ## 📁 Datasets
 
-The exercises use Gapminder datasets supplied with the Piscine:
+The exercises use the following Gapminder datasets:
 
-- `life_expectancy_years.csv`
-- `population_total.csv`
-- `income_per_person_gdppercapita_ppp_inflation_adjusted.csv`
+| Dataset | Description |
+|---|---|
+| `life_expectancy_years.csv` | Life expectancy data for different countries over time |
+| `population_total.csv` | Population data for different countries over time |
+| `income_per_person_gdppercapita_ppp_inflation_adjusted.csv` | Income per person data adjusted for inflation and purchasing power parity |
 
-The datasets are used for local execution and are not required to be permanently stored in the repository unless specified by the exercise.
+The datasets are used for local execution and testing. They do not need to be permanently stored in the repository unless specified by the exercise.
 
 ## ▶️ Running an Exercise
 
@@ -116,5 +136,4 @@ cd ex01
 python3 aff_life.py
 ```
 
-For exercises that require CSV datasets, make sure the corresponding dataset files are available in the exercise directory before running the program.
-```
+For exercises that require CSV datasets, make sure the corresponding files are available in the exercise directory before running the program.
