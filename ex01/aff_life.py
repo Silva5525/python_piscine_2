@@ -31,10 +31,11 @@ def plot_life_expectancy(
         print(f"Country not found: {country}")
         return
 
-    years = dataset.columns[1:]
+    years = dataset.columns[1:].astype(int)
     life_expectancy = country_data.iloc[0, 1:]
 
     plt.plot(years, life_expectancy, label=country)
+    plt.xticks(range(1800, 2101, 20), rotation=45)
     plt.title(f"{country} Life Expectancy Projections")
     plt.xlabel("Year")
     plt.ylabel("Life expectancy")
